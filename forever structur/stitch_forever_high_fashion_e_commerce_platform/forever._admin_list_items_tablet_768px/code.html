@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. Admin — List Items (Tablet)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[1024px] bg-light-surface-container-low text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin-tablet h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+        <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        <span class="px-2 py-0.5 rounded-full border border-dusty-mauve font-label text-label-sm uppercase">Admin</span>
+      </div>
+      <a href="/admin/login" class="px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md uppercase">Logout</a>
+    </header>
+
+    <div class="flex-1 flex">
+      <aside class="w-44 shrink-0 bg-light-surface border-r border-light-outline-variant pt-5 pl-4 flex flex-col gap-2.5 min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <a href="/admin/add" class="flex items-center gap-2.5 px-3 py-2.5 border-y border-l border-light-outline-variant rounded-l-sm font-label text-label-md text-light-on-surface-variant">Add Items</a>
+        <a href="/admin/list" class="flex items-center gap-2.5 px-3 py-2.5 border-y border-l border-dusty-mauve bg-dusty-mauve-soft rounded-l-sm font-label text-label-md">List Items</a>
+        <a href="/admin/orders" class="flex items-center gap-2.5 px-3 py-2.5 border-y border-l border-light-outline-variant rounded-l-sm font-label text-label-md text-light-on-surface-variant">Orders</a>
+      </aside>
+
+      <main class="flex-1 p-6">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">All Products List</h1>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container border border-light-outline-variant font-label text-label-sm uppercase">
+                  <th class="py-2.5 px-3">Image</th>
+                  <th class="py-2.5 px-3">Name</th>
+                  <th class="py-2.5 px-3">Category</th>
+                  <th class="py-2.5 px-3">Price</th>
+                  <th class="py-2.5 px-3 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant text-body-sm">
+                <tr>
+                  <td class="py-2.5 px-3"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDmqHRKckF1j5sz1xC2tOJA5x1peMFoMRyZRqg5i2XSXCtFbAAlsqKl70vxuVWEKG3WutEnQhmSHe8V2YWVXIn1vf0yveQq4NomYSxPGqJRnAMIZjViuDOfDJIlN9RZoXI4iJzLFbSOaFs4BB9QRf48C4qVLfN7Y6DQddxmU6I5xuIzzJgjvXQ0teoWxC_sc8y96fqUL8A-0gQJZwNFaOQOimVPinDSa5mle5JcAtGZy9sznKNdJmi6te2suFCNwA" alt="Silk dress" class="w-10 aspect-[3/4] object-cover rounded-sm"></td>
+                  <td class="py-2.5 px-3 font-medium">Bias-Cut Silk Midi Dress</td>
+                  <td class="py-2.5 px-3 text-light-on-surface-variant">Women</td>
+                  <td class="py-2.5 px-3 tabular-nums">$185.00</td>
+                  <td class="py-2.5 px-3 text-right"><button type="button" aria-label="Delete" class="w-8 h-8 inline-flex items-center justify-center rounded-full hover:text-error"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button></td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDbgmYyRfReVSfEGOANu0Zh9r79WasCnR17FcJwQlkH94VyB47wK4ngmS1jfg4rbJd22t0MxPHzoHL4aC7tUUiegr37RrtppKvqKFKFd2JodMGuZBxnS8-5XLr3947I0jbjWi31L_MzgDPay19nHmmvt8xB34dr_aXl76rxbHoK9DzW1hKdsk9i03aeM9PpPiw5iNHyfaz_e-Tncw-6CJNUP3gSpwwf4VOGW9eWjKttw67MpnH-IQ0nIkKHtg" alt="Wool overcoat" class="w-10 aspect-[3/4] object-cover rounded-sm"></td>
+                  <td class="py-2.5 px-3 font-medium">Double-Breasted Wool Overcoat</td>
+                  <td class="py-2.5 px-3 text-light-on-surface-variant">Women</td>
+                  <td class="py-2.5 px-3 tabular-nums">$340.00</td>
+                  <td class="py-2.5 px-3 text-right"><button type="button" aria-label="Delete" class="w-8 h-8 inline-flex items-center justify-center rounded-full hover:text-error"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button></td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBo73Q1wfBxuNzu5lk3jK8Z6Cf2YZwvOk80f57f9Q9d70qJwAlJqPLGEcY-P9Ista68UQ2d6xVD91O4vUELnx2-_oub0C9g3TwBRbISQSKlmODgHXcT92q7HxDrdcz9zgLhZMlLzOrAFATswLbnwo5RBOnH10Grqx1vHoNv8oQE5ZYyEwqyMR81EZaewEVR62P-Mn6wl7lWQqcZZUaJ8aos8gD50PtF-_qknc5vMQ92hmfbBNGvJptXWLVpIsFVs4--" alt="Cashmere crewneck" class="w-10 aspect-[3/4] object-cover rounded-sm"></td>
+                  <td class="py-2.5 px-3 font-medium">Charcoal Cashmere Crewneck</td>
+                  <td class="py-2.5 px-3 text-light-on-surface-variant">Men</td>
+                  <td class="py-2.5 px-3 tabular-nums">$210.00</td>
+                  <td class="py-2.5 px-3 text-right"><button type="button" aria-label="Delete" class="w-8 h-8 inline-flex items-center justify-center rounded-full hover:text-error"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF8F9;
+    color: #3A383A;
+    font-family: 'Raleway', system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.Toastify__toast {
+  border-radius: 4px !important;
+  border: 1px solid #E5E1E6 !important;
+  background-color: #FFFFFF !important;
+  color: #3A383A !important;
+  font-family: 'Raleway', system-ui, sans-serif !important;
+  font-size: 14px !important;
+}

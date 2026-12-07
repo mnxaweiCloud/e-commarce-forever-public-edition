@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. Admin — List Items (Desktop)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[1024px] bg-light-surface-container-low text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin-desktop h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="/home" class="inline-flex items-baseline gap-0.5">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+        <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full border border-dusty-mauve font-label text-label-sm uppercase text-light-on-surface">Admin Panel</span>
+      </div>
+      <a href="/admin/login" class="px-5 py-2 rounded-full bg-light-primary hover:bg-dusty-mauve-hover text-light-on-primary font-label text-label-md uppercase whitespace-nowrap">Logout</a>
+    </header>
+
+    <div class="flex-1 flex">
+      <aside class="w-60 shrink-0 bg-light-surface border-r border-light-outline-variant pt-6 pl-6 flex flex-col gap-3 min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <a href="/admin/add" class="flex items-center gap-3 px-4 py-3 border-y border-l border-light-outline-variant rounded-l-sm text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Add Items</span>
+        </a>
+        <a href="/admin/list" class="flex items-center gap-3 px-4 py-3 border-y border-l border-dusty-mauve bg-dusty-mauve-soft rounded-l-sm text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">List Items</span>
+        </a>
+        <a href="/admin/orders" class="flex items-center gap-3 px-4 py-3 border-y border-l border-light-outline-variant rounded-l-sm text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Orders</span>
+        </a>
+      </aside>
+
+      <main class="flex-1 p-10">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col gap-5">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">All Products List</h1>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container border border-light-outline-variant font-label text-label-md uppercase text-light-on-surface">
+                  <th class="py-3 px-4">Image</th>
+                  <th class="py-3 px-4">Name</th>
+                  <th class="py-3 px-4">Category</th>
+                  <th class="py-3 px-4">Price</th>
+                  <th class="py-3 px-4 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant text-body-md">
+                <tr>
+                  <td class="py-3 px-4"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDmqHRKckF1j5sz1xC2tOJA5x1peMFoMRyZRqg5i2XSXCtFbAAlsqKl70vxuVWEKG3WutEnQhmSHe8V2YWVXIn1vf0yveQq4NomYSxPGqJRnAMIZjViuDOfDJIlN9RZoXI4iJzLFbSOaFs4BB9QRf48C4qVLfN7Y6DQddxmU6I5xuIzzJgjvXQ0teoWxC_sc8y96fqUL8A-0gQJZwNFaOQOimVPinDSa5mle5JcAtGZy9sznKNdJmi6te2suFCNwA" alt="Bias-Cut Silk Midi Dress" class="w-12 aspect-[3/4] object-cover rounded-sm bg-light-surface-container"></td>
+                  <td class="py-3 px-4 font-medium">Bias-Cut Silk Midi Dress</td>
+                  <td class="py-3 px-4 text-light-on-surface-variant">Women</td>
+                  <td class="py-3 px-4 tabular-nums">$185.00</td>
+                  <td class="py-3 px-4 text-right"><button type="button" aria-label="Delete Bias-Cut Silk Midi Dress" class="w-8 h-8 inline-flex items-center justify-center rounded-full text-light-on-surface hover:text-error hover:bg-light-surface-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button></td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDbgmYyRfReVSfEGOANu0Zh9r79WasCnR17FcJwQlkH94VyB47wK4ngmS1jfg4rbJd22t0MxPHzoHL4aC7tUUiegr37RrtppKvqKFKFd2JodMGuZBxnS8-5XLr3947I0jbjWi31L_MzgDPay19nHmmvt8xB34dr_aXl76rxbHoK9DzW1hKdsk9i03aeM9PpPiw5iNHyfaz_e-Tncw-6CJNUP3gSpwwf4VOGW9eWjKttw67MpnH-IQ0nIkKHtg" alt="Double-Breasted Wool Overcoat" class="w-12 aspect-[3/4] object-cover rounded-sm bg-light-surface-container"></td>
+                  <td class="py-3 px-4 font-medium">Double-Breasted Wool Overcoat</td>
+                  <td class="py-3 px-4 text-light-on-surface-variant">Women</td>
+                  <td class="py-3 px-4 tabular-nums">$340.00</td>
+                  <td class="py-3 px-4 text-right"><button type="button" aria-label="Delete Double-Breasted Wool Overcoat" class="w-8 h-8 inline-flex items-center justify-center rounded-full text-light-on-surface hover:text-error hover:bg-light-surface-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button></td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBo73Q1wfBxuNzu5lk3jK8Z6Cf2YZwvOk80f57f9Q9d70qJwAlJqPLGEcY-P9Ista68UQ2d6xVD91O4vUELnx2-_oub0C9g3TwBRbISQSKlmODgHXcT92q7HxDrdcz9zgLhZMlLzOrAFATswLbnwo5RBOnH10Grqx1vHoNv8oQE5ZYyEwqyMR81EZaewEVR62P-Mn6wl7lWQqcZZUaJ8aos8gD50PtF-_qknc5vMQ92hmfbBNGvJptXWLVpIsFVs4--" alt="Charcoal Cashmere Crewneck" class="w-12 aspect-[3/4] object-cover rounded-sm bg-light-surface-container"></td>
+                  <td class="py-3 px-4 font-medium">Charcoal Cashmere Crewneck</td>
+                  <td class="py-3 px-4 text-light-on-surface-variant">Men</td>
+                  <td class="py-3 px-4 tabular-nums">$210.00</td>
+                  <td class="py-3 px-4 text-right"><button type="button" aria-label="Delete Charcoal Cashmere Crewneck" class="w-8 h-8 inline-flex items-center justify-center rounded-full text-light-on-surface hover:text-error hover:bg-light-surface-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button></td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-4"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDzZ6xDxIAXJcBhPsqwj7bUf8r0QnBYqWVk3da7M8ZPRqSYDhdvNUwRAGJKki2iJiJSIAqqE79jl1rWVrZz9fmyGRHTd46WYQ5YSI6LKiq7zSXokZXxCydhgw_5LQ1X2Wr9sS7wPhbJ7jzu2FEDdXd34yDK0EqUzp_Ozht00F9SLCARkng1tYxuTdZVhk8jO_p3RdWVwCZN7BstaICjROmQmXWB95Sk1WNd-HziS3OhRN8LX0swTc1SWFdtiNE" alt="Junior Organic Knit Cardigan" class="w-12 aspect-[3/4] object-cover rounded-sm bg-light-surface-container"></td>
+                  <td class="py-3 px-4 font-medium">Junior Organic Knit Cardigan</td>
+                  <td class="py-3 px-4 text-light-on-surface-variant">Kids</td>
+                  <td class="py-3 px-4 tabular-nums">$88.00</td>
+                  <td class="py-3 px-4 text-right"><button type="button" aria-label="Delete Junior Organic Knit Cardigan" class="w-8 h-8 inline-flex items-center justify-center rounded-full text-light-on-surface hover:text-error hover:bg-light-surface-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>

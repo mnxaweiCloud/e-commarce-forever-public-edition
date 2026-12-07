@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. — Place Order (Mobile)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[884px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-page-margin h-16 flex items-center justify-between">
+        <a href="/home" class="inline-flex items-baseline gap-0.5">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+        <button type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin py-5 flex flex-col gap-6">
+      <div class="flex items-center gap-2">
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface uppercase">Place Order</h1>
+        <span class="w-7 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+      </div>
+
+      <form class="flex flex-col gap-3">
+        <div class="grid grid-cols-2 gap-2.5">
+          <input type="text" placeholder="First name" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          <input type="text" placeholder="Last name" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+        <input type="email" placeholder="Email address" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        <input type="text" placeholder="Street address" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        <div class="grid grid-cols-2 gap-2.5">
+          <input type="text" placeholder="City" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          <input type="text" placeholder="State / Region" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <input type="text" placeholder="Zip code" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          <input type="text" placeholder="Country" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+        <input type="tel" placeholder="Phone number" class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+      </form>
+
+      <article class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-2.5">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md uppercase text-light-on-surface border-b border-light-outline-variant pb-2">Order Summary</h2>
+        <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Subtotal</span><span class="tabular-nums">$333.00</span></div>
+        <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Shipping</span><span class="tabular-nums">$10.00</span></div>
+        <div class="flex justify-between text-title-md border-t border-light-outline-variant pt-2 font-semibold"><span>Total</span><span class="tabular-nums">$343.00</span></div>
+      </article>
+
+      <div class="flex flex-col gap-2.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Payment Method</span>
+        <div class="flex items-center gap-2.5 px-3.5 py-3 rounded-sm border-2 border-dusty-mauve bg-light-surface"><span class="w-2.5 h-2.5 rounded-full bg-dusty-mauve" aria-hidden="true"></span><span class="font-label text-label-md">Stripe</span></div>
+        <div class="flex items-center gap-2.5 px-3.5 py-3 rounded-sm border border-light-outline-variant bg-light-surface"><span class="w-2.5 h-2.5 rounded-full border border-light-outline-variant" aria-hidden="true"></span><span class="font-label text-label-md text-light-on-surface-variant">Razorpay</span></div>
+        <div class="flex items-center gap-2.5 px-3.5 py-3 rounded-sm border border-light-outline-variant bg-light-surface"><span class="w-2.5 h-2.5 rounded-full border border-light-outline-variant" aria-hidden="true"></span><span class="font-label text-label-md text-light-on-surface-variant">Cash on Delivery</span></div>
+      </div>
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <div class="fixed inset-x-0 bottom-0 z-40 bg-light-surface border-t border-light-outline-variant px-page-margin py-3">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-3.5 rounded-sm bg-light-primary hover:bg-dusty-mauve-hover text-light-on-primary font-label text-label-lg uppercase">
+        <span data-design-text-token="label-lg">Place Order — $343.00</span>
+      </button>
+    </div>
+
+  </div>
+
+
+</body></html>

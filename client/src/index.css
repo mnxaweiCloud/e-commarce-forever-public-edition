@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #3A383A;
+    font-family: 'Raleway', system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Toastify FOREVER. editorial styling */
+.Toastify__toast {
+  border-radius: 4px !important;
+  border: 1px solid #E5E1E6 !important;
+  background-color: #FFFFFF !important;
+  color: #3A383A !important;
+  font-family: 'Raleway', system-ui, sans-serif !important;
+  font-size: 14px !important;
+  box-shadow: 0 4px 16px rgba(58, 56, 58, 0.08) !important;
+}
+
+.Toastify__progress-bar--success {
+  background: #2F6F4E !important;
+}
+
+.Toastify__progress-bar--error {
+  background: #BA1A1A !important;
+}
+
+.Toastify__progress-bar--info {
+  background: #C288A4 !important;
+}

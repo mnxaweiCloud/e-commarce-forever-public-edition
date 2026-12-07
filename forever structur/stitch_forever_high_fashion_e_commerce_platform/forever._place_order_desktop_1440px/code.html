@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. — Place Order (Desktop)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="/home" class="inline-flex items-baseline gap-0.5 rounded-sm">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="/home" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant"><span data-design-text-token="label-md">Home</span></a>
+          <a href="/collection" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant"><span data-design-text-token="label-md">Collection</span></a>
+          <a href="/about" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant"><span data-design-text-token="label-md">About</span></a>
+          <a href="/contact" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant"><span data-design-text-token="label-md">Contact</span></a>
+        </nav>
+        <a href="/cart" aria-label="Shopping bag with 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm">2</span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1360px] w-full mx-auto px-page-margin-desktop py-section-sm">
+      <form class="grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Delivery Information -->
+        <div class="col-span-7 flex flex-col gap-5">
+          <div class="flex items-center gap-3 mb-2">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase tracking-wide">
+              <span class="text-light-on-surface-variant font-normal">Delivery</span> Information
+            </h1>
+            <span class="w-10 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" placeholder="First name" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            <input type="text" placeholder="Last name" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </div>
+          <input type="email" placeholder="Email address" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          <input type="text" placeholder="Street address" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" placeholder="City" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            <input type="text" placeholder="State / Region" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" placeholder="Zip code" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            <input type="text" placeholder="Country" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </div>
+          <input type="tel" placeholder="Phone number" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+
+        <!-- Right: Totals + Payment Method -->
+        <div class="col-span-5 flex flex-col gap-6">
+          <article class="p-6 rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-4">
+            <div class="flex items-center gap-3 border-b border-light-outline-variant pb-3">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-light-on-surface">Cart Totals</h2>
+              <span class="w-8 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+            </div>
+            <div class="flex justify-between text-body-md"><span class="text-light-on-surface-variant">Subtotal</span><span class="tabular-nums">$333.00</span></div>
+            <div class="flex justify-between text-body-md border-t border-light-outline-variant pt-3"><span class="text-light-on-surface-variant">Shipping Fee</span><span class="tabular-nums">$10.00</span></div>
+            <div class="flex justify-between text-title-md border-t border-light-outline-variant pt-3 font-semibold"><span>Total</span><span class="tabular-nums">$343.00</span></div>
+          </article>
+
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-3">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface">Payment Method</h2>
+              <span class="w-8 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+            </div>
+            <div class="grid grid-cols-3 gap-3">
+              <label class="flex items-center gap-2.5 px-3.5 py-3 rounded-sm border-2 border-dusty-mauve bg-light-surface cursor-pointer">
+                <span class="w-3 h-3 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Stripe</span>
+              </label>
+              <label class="flex items-center gap-2.5 px-3.5 py-3 rounded-sm border border-light-outline-variant bg-light-surface cursor-pointer">
+                <span class="w-3 h-3 rounded-full border border-light-outline-variant inline-block" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Razorpay</span>
+              </label>
+              <label class="flex items-center gap-2.5 px-3.5 py-3 rounded-sm border border-light-outline-variant bg-light-surface cursor-pointer">
+                <span class="w-3 h-3 rounded-full border border-light-outline-variant inline-block" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap">Cash on Delivery</span>
+              </label>
+            </div>
+          </div>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full py-3.5 rounded-sm bg-light-primary hover:bg-dusty-mauve-hover text-light-on-primary font-label text-label-lg uppercase transition-colors">
+            <span data-design-text-token="label-lg">Place Order</span>
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="border-t border-light-outline-variant py-5 text-center mt-12">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Copyright 2026 © FOREVER. All Rights Reserved.</p>
+    </footer>
+
+  </div>
+
+
+</body></html>

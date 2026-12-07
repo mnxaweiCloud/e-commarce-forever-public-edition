@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. — Collection (Desktop)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Persistent Desktop Navbar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="/home" class="inline-flex items-baseline gap-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="/home" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+          <a href="/collection" class="relative py-1 font-label text-label-md uppercase text-light-on-surface border-b-2 border-dusty-mauve">
+            <span data-design-text-token="label-md">Collection</span>
+          </a>
+          <a href="/about" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">About</span>
+          </a>
+          <a href="/contact" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Contact</span>
+          </a>
+          <a href="/admin" class="px-3 py-1 rounded-full border border-light-outline-variant font-label text-label-sm uppercase text-light-on-surface-variant hover:border-light-primary hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">Admin</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search collection" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+          </button>
+          <a href="/login" aria-label="Account and orders" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          </a>
+          <a href="/cart" aria-label="Shopping bag with 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Search Bar Strip -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-5">
+        <div class="max-w-[1360px] mx-auto px-page-margin-desktop flex items-center justify-center">
+          <div class="relative w-full max-w-xl flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-4 pointer-events-none" aria-hidden="true">search</span>
+            <label for="collection-search-desktop" class="sr-only">Search garments</label>
+            <input type="search" placeholder="Search silk dresses, cashmere, outerwear..." class="w-full pl-11 pr-4 py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </div>
+        </div>
+      </section>
+
+      <!-- Side-by-Side Filter Sidebar + 4-Column Product Grid -->
+      <section class="max-w-[1360px] mx-auto px-page-margin-desktop py-section-sm">
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Filter Sidebar -->
+          <aside aria-label="Product filters" class="col-span-3 flex flex-col gap-gutter-lg sticky top-28">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg uppercase tracking-wider text-light-on-surface">Filters</h2>
+
+            <div class="p-5 rounded-sm border border-light-outline-variant bg-light-surface flex flex-col gap-3">
+              <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Categories</h3>
+              <div class="flex flex-col gap-2.5">
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve focus:ring-dusty-mauve">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Men</span>
+                </label>
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-dusty-mauve focus:ring-dusty-mauve">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Women</span>
+                </label>
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve focus:ring-dusty-mauve">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kids</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-sm border border-light-outline-variant bg-light-surface flex flex-col gap-3">
+              <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Type</h3>
+              <div class="flex flex-col gap-2.5">
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve focus:ring-dusty-mauve">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Topwear</span>
+                </label>
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve focus:ring-dusty-mauve">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bottomwear</span>
+                </label>
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve focus:ring-dusty-mauve">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Winterwear</span>
+                </label>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Product Grid -->
+          <div class="col-span-9 flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-3">
+                <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase tracking-wide">
+                  <span class="text-light-on-surface-variant font-normal">All</span> Collections
+                </h1>
+                <span class="w-10 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <label for="sort-select-desktop" class="sr-only">Sort products</label>
+                <select class="px-3.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                  <option value="relevant">Sort by: Relevant</option>
+                  <option value="low-high">Sort by: Low to High</option>
+                  <option value="high-low">Sort by: High to Low</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-x-gutter-lg gap-y-gutter-xl items-stretch">
+              <a href="/product/bias-silk-slip" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmqHRKckF1j5sz1xC2tOJA5x1peMFoMRyZRqg5i2XSXCtFbAAlsqKl70vxuVWEKG3WutEnQhmSHe8V2YWVXIn1vf0yveQq4NomYSxPGqJRnAMIZjViuDOfDJIlN9RZoXI4iJzLFbSOaFs4BB9QRf48C4qVLfN7Y6DQddxmU6I5xuIzzJgjvXQ0teoWxC_sc8y96fqUL8A-0gQJZwNFaOQOimVPinDSa5mle5JcAtGZy9sznKNdJmi6te2suFCNwA" alt="Bias-Cut Silk Midi Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Bias-Cut Silk Midi Dress</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$185.00</p>
+                </header>
+              </a>
+
+              <a href="/product/camel-wool-overcoat" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbgmYyRfReVSfEGOANu0Zh9r79WasCnR17FcJwQlkH94VyB47wK4ngmS1jfg4rbJd22t0MxPHzoHL4aC7tUUiegr37RrtppKvqKFKFd2JodMGuZBxnS8-5XLr3947I0jbjWi31L_MzgDPay19nHmmvt8xB34dr_aXl76rxbHoK9DzW1hKdsk9i03aeM9PpPiw5iNHyfaz_e-Tncw-6CJNUP3gSpwwf4VOGW9eWjKttw67MpnH-IQ0nIkKHtg" alt="Double-Breasted Wool Overcoat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Camel Wool Overcoat</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$340.00</p>
+                </header>
+              </a>
+
+              <a href="/product/ivory-linen-blazer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1Wo4jtFV1rT2pvMTxUrdIz2Qfw-u51MTVGYMGCzJACSmyv_jAaJK5473XxJ4sEPArXhazyTHDVmQw75QOn9tXAZYKenZMZVoyCd-NAavuDZ9NO5kKnqgZeWUFNdx79WbWBDv2MHZOhMS36bscpLKFXd_mjAb2BnbDdklJfBuWSCgwjHEqvfbjtyujHq7IGPhNxSAxyX7X-BQTVgX9lgt_10h63hmEcRq-2HQJuY93OocYuVs5oIZCjmkI1A" alt="Ivory Tailored Linen Blazer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Ivory Linen Blazer</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$245.00</p>
+                </header>
+              </a>
+
+              <a href="/product/mauve-ribbed-knit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0VQt0qoD8xQ2nuysbdSsGXELOsf78SKwiAiLLxH1rME3MgH2of8svSfDRp64ldMYmNKYBA1dp4oA5cKXr3PQfy0PjkrCs9U2faCBku3SAI-O_zqbEqroOzPvzpV7FoNYUef3TmSUZOc4qiuHFYoYvgBolADURp6v40DT0cbKw_b0SMFkrzI7zZz22FrLRG_uufKSQJ0GUb_hClGTaph4Io0Dv1esYKB7ZGMfbadR75WKgyhYYbUBaiQ" alt="Dusty Mauve Ribbed Turtleneck" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Mauve Ribbed Knit</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$148.00</p>
+                </header>
+              </a>
+
+              <a href="/product/charcoal-cashmere-knit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBo73Q1wfBxuNzu5lk3jK8Z6Cf2YZwvOk80f57f9Q9d70qJwAlJqPLGEcY-P9Ista68UQ2d6xVD91O4vUELnx2-_oub0C9g3TwBRbISQSKlmODgHXcT92q7HxDrdcz9zgLhZMlLzOrAFATswLbnwo5RBOnH10Grqx1vHoNv8oQE5ZYyEwqyMR81EZaewEVR62P-Mn6wl7lWQqcZZUaJ8aos8gD50PtF-_qknc5vMQ92hmfbBNGvJptXWLVpIsFVs4--" alt="Charcoal Cashmere Crewneck" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Charcoal Cashmere Crewneck</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$210.00</p>
+                </header>
+              </a>
+
+              <a href="/product/pleated-wool-trousers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgFkNUv2XZBbSAPRAzH4RiAjvCPRNSU-E79gUdLn4RDK9fUduUjv4b7ioaM5rC3gqKE1xP3i1HlZRFrBTYnjTqLGIKQuEOTzz8x8Ku_FINCiuLMrcfxAErZGHloTyUG-oMV2naiseioKCerBloEse68zP6Io7MbQrzS5tiyAjQlP1cZhY5HZtMWONMniau-Y49Sqo81NdOnUu6kvvTh571wBKiVMys3r1Jz5rVZ6G-jCS02Wx4WYhR4BvWTtxBJQ" alt="Pleated Wide-Leg Trousers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Pleated Wide-Leg Trousers</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$165.00</p>
+                </header>
+              </a>
+
+              <a href="/product/organic-poplin-shirt" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqeJ1QdnY-8Xy2wExcHadDOSWfUVfDx56FM_aQI57FIYnM29UDwIlQGmvWzrNiSu6C2TzGSZ_3xsGfkB81B2Pmh3KOqVEMIvIR-42Y0NO3ybM6czSnvviV-wUEjMZdENEPCfqn4Bl1iCscAlGOi0sbji9YEfyHIjJmXuusjNsKtUZqteKVFJPgEAV1UohghvTpA5Ft_rxBzPCYUf7Qkardm4lFKOF9IRkVamvzhrbDOYcM8PZq0YyI93Im" alt="Crisp Organic Poplin Shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Crisp Organic Poplin Shirt</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$120.00</p>
+                </header>
+              </a>
+
+              <a href="/product/espresso-satin-skirt" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-3 h-full">
+                <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOLW79LgxK-l6Znm4NbdntRAHXlYHYaRqeFYrDpGid7kAIqiPDn4ASbAyPxx45HAYeyCgdGX5-rvWwkfT7xPNNozWhy4haHOqrTCVohpqAurDubPWACDuWYGuEBN51l_TalMQd6JETDEJNj5p-B8spfbNv9a4TioWvShKa9BZThrJjdg-vUk1z845JKaD-oXLYHAU-wXNK3IzQWKmIraov1Uium0OUTW_qzT3nAFJxsJ0rx3ZAiXqywaMx" alt="Espresso Fluid Satin Skirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+                </div>
+                <header class="flex flex-col gap-1">
+                  <h3 data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface group-hover:text-dusty-mauve-hover transition-colors duration-state-change">Espresso Fluid Satin Skirt</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$155.00</p>
+                </header>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Persistent Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1360px] mx-auto px-page-margin-desktop py-section grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-6 flex flex-col gap-gutter-md">
+          <a href="/home" class="inline-flex items-baseline gap-0.5 w-fit">
+            <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+            <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+          </a>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-md text-pretty">
+            FOREVER. is a contemporary fashion house dedicated to clean architectural silhouettes, noble natural fabrics, and thoughtful everyday luxury.
+          </p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface mb-1">Company</h3>
+          <ul class="flex flex-col gap-2">
+            <li><a href="/home" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Home</a></li>
+            <li><a href="/about" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">About us</a></li>
+            <li><a href="/orders" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Delivery &amp; Orders</a></li>
+            <li><a href="/contact" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Privacy policy</a></li>
+          </ul>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface mb-1">Get in Touch</h3>
+          <ul class="flex flex-col gap-2">
+            <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">+1 (212) 555-0194</li>
+            <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">concierge@foreveratelier.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-page-margin-desktop py-5 text-center">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Copyright 2026 © FOREVER. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. — Collection (Mobile)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[884px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Persistent Navbar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-page-margin h-16 flex items-center justify-between">
+        <a href="/home" class="inline-flex items-baseline gap-0.5">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+        <div class="flex items-center gap-1">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search collection" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          </button>
+          <a href="/login" aria-label="Account" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+          </a>
+          <a href="/cart" aria-label="Shopping bag with 2 items" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0.5 right-0.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </span>
+          </a>
+          <button type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Search + Filter / Sort Controls -->
+      <section class="px-page-margin pt-gutter-md pb-4 flex flex-col gap-3 border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+          <label for="collection-search-mobile" class="sr-only">Search garments</label>
+          <input type="search" placeholder="Search garments..." class="w-full pl-10 pr-4 py-2 rounded-full bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+
+        <div class="flex items-center justify-between gap-2">
+          <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-sm border border-light-outline-variant bg-light-surface font-label text-label-md uppercase text-light-on-surface">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-md">Filters</span>
+          </button>
+
+          <label for="sort-select-mobile" class="sr-only">Sort products</label>
+          <select class="px-3 py-2 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-sm text-light-on-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            <option value="relevant">Sort: Relevant</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- 2-Column Mobile Product Grid -->
+      <section class="px-page-margin py-section-sm">
+        <div class="flex items-center gap-2 mb-5">
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface uppercase">
+            <span class="text-light-on-surface-variant font-normal">All</span> Collections
+          </h1>
+          <span class="w-7 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-lg items-stretch">
+          <a href="/product/bias-silk-slip" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-2 h-full">
+            <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDmqHRKckF1j5sz1xC2tOJA5x1peMFoMRyZRqg5i2XSXCtFbAAlsqKl70vxuVWEKG3WutEnQhmSHe8V2YWVXIn1vf0yveQq4NomYSxPGqJRnAMIZjViuDOfDJIlN9RZoXI4iJzLFbSOaFs4BB9QRf48C4qVLfN7Y6DQddxmU6I5xuIzzJgjvXQ0teoWxC_sc8y96fqUL8A-0gQJZwNFaOQOimVPinDSa5mle5JcAtGZy9sznKNdJmi6te2suFCNwA" alt="Bias-Cut Silk Midi Dress" class="w-full h-full object-cover"></div>
+            <header class="flex flex-col gap-0.5"><h3 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Bias-Cut Silk Midi Dress</h3><p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$185.00</p></header>
+          </a>
+          <a href="/product/camel-wool-overcoat" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-2 h-full">
+            <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDbgmYyRfReVSfEGOANu0Zh9r79WasCnR17FcJwQlkH94VyB47wK4ngmS1jfg4rbJd22t0MxPHzoHL4aC7tUUiegr37RrtppKvqKFKFd2JodMGuZBxnS8-5XLr3947I0jbjWi31L_MzgDPay19nHmmvt8xB34dr_aXl76rxbHoK9DzW1hKdsk9i03aeM9PpPiw5iNHyfaz_e-Tncw-6CJNUP3gSpwwf4VOGW9eWjKttw67MpnH-IQ0nIkKHtg" alt="Double-Breasted Wool Overcoat" class="w-full h-full object-cover"></div>
+            <header class="flex flex-col gap-0.5"><h3 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Double-Breasted Wool Overcoat</h3><p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$340.00</p></header>
+          </a>
+          <a href="/product/ivory-linen-blazer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-2 h-full">
+            <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrB1Wo4jtFV1rT2pvMTxUrdIz2Qfw-u51MTVGYMGCzJACSmyv_jAaJK5473XxJ4sEPArXhazyTHDVmQw75QOn9tXAZYKenZMZVoyCd-NAavuDZ9NO5kKnqgZeWUFNdx79WbWBDv2MHZOhMS36bscpLKFXd_mjAb2BnbDdklJfBuWSCgwjHEqvfbjtyujHq7IGPhNxSAxyX7X-BQTVgX9lgt_10h63hmEcRq-2HQJuY93OocYuVs5oIZCjmkI1A" alt="Ivory Tailored Linen Blazer" class="w-full h-full object-cover"></div>
+            <header class="flex flex-col gap-0.5"><h3 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Ivory Tailored Linen Blazer</h3><p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$245.00</p></header>
+          </a>
+          <a href="/product/mauve-ribbed-knit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-2 h-full">
+            <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD0VQt0qoD8xQ2nuysbdSsGXELOsf78SKwiAiLLxH1rME3MgH2of8svSfDRp64ldMYmNKYBA1dp4oA5cKXr3PQfy0PjkrCs9U2faCBku3SAI-O_zqbEqroOzPvzpV7FoNYUef3TmSUZOc4qiuHFYoYvgBolADURp6v40DT0cbKw_b0SMFkrzI7zZz22FrLRG_uufKSQJ0GUb_hClGTaph4Io0Dv1esYKB7ZGMfbadR75WKgyhYYbUBaiQ" alt="Dusty Mauve Ribbed Turtleneck" class="w-full h-full object-cover"></div>
+            <header class="flex flex-col gap-0.5"><h3 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Dusty Mauve Ribbed Turtleneck</h3><p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$148.00</p></header>
+          </a>
+          <a href="/product/charcoal-cashmere-knit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-2 h-full">
+            <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBo73Q1wfBxuNzu5lk3jK8Z6Cf2YZwvOk80f57f9Q9d70qJwAlJqPLGEcY-P9Ista68UQ2d6xVD91O4vUELnx2-_oub0C9g3TwBRbISQSKlmODgHXcT92q7HxDrdcz9zgLhZMlLzOrAFATswLbnwo5RBOnH10Grqx1vHoNv8oQE5ZYyEwqyMR81EZaewEVR62P-Mn6wl7lWQqcZZUaJ8aos8gD50PtF-_qknc5vMQ92hmfbBNGvJptXWLVpIsFVs4--" alt="Charcoal Cashmere Crewneck" class="w-full h-full object-cover"></div>
+            <header class="flex flex-col gap-0.5"><h3 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Charcoal Cashmere Crewneck</h3><p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$210.00</p></header>
+          </a>
+          <a href="/product/pleated-wool-trousers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col gap-2 h-full">
+            <div class="w-full aspect-[3/4] bg-light-surface-container overflow-hidden rounded-sm"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAgFkNUv2XZBbSAPRAzH4RiAjvCPRNSU-E79gUdLn4RDK9fUduUjv4b7ioaM5rC3gqKE1xP3i1HlZRFrBTYnjTqLGIKQuEOTzz8x8Ku_FINCiuLMrcfxAErZGHloTyUG-oMV2naiseioKCerBloEse68zP6Io7MbQrzS5tiyAjQlP1cZhY5HZtMWONMniau-Y49Sqo81NdOnUu6kvvTh571wBKiVMys3r1Jz5rVZ6G-jCS02Wx4WYhR4BvWTtxBJQ" alt="Pleated Wide-Leg Trousers" class="w-full h-full object-cover"></div>
+            <header class="flex flex-col gap-0.5"><h3 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Pleated Wide-Leg Trousers</h3><p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$165.00</p></header>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Slide-up Filter Bottom Sheet (hidden by default) -->
+    <div class="fixed inset-x-0 bottom-0 z-50 hidden bg-light-surface border-t border-light-outline-variant rounded-t-lg p-6 flex flex-col gap-5">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <span data-design-text-token="title-md" class="font-title text-title-md uppercase text-light-on-surface">Filters</span>
+        <button type="button" aria-label="Close filters" class="w-8 h-8 inline-flex items-center justify-center rounded-full text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Categories</span>
+        <div class="flex flex-wrap gap-4">
+          <label class="inline-flex items-center gap-2"><input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve"><span data-design-text-token="body-sm" class="font-body text-body-sm">Men</span></label>
+          <label class="inline-flex items-center gap-2"><input type="checkbox" checked class="rounded-sm border-light-outline-variant text-dusty-mauve"><span data-design-text-token="body-sm" class="font-body text-body-sm">Women</span></label>
+          <label class="inline-flex items-center gap-2"><input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve"><span data-design-text-token="body-sm" class="font-body text-body-sm">Kids</span></label>
+        </div>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Type</span>
+        <div class="flex flex-wrap gap-4">
+          <label class="inline-flex items-center gap-2"><input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve"><span data-design-text-token="body-sm" class="font-body text-body-sm">Topwear</span></label>
+          <label class="inline-flex items-center gap-2"><input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve"><span data-design-text-token="body-sm" class="font-body text-body-sm">Bottomwear</span></label>
+          <label class="inline-flex items-center gap-2"><input type="checkbox" class="rounded-sm border-light-outline-variant text-dusty-mauve"><span data-design-text-token="body-sm" class="font-body text-body-sm">Winterwear</span></label>
+        </div>
+      </div>
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-3 rounded-sm bg-light-primary hover:bg-dusty-mauve-hover text-light-on-primary font-label text-label-lg uppercase">
+        <span data-design-text-token="label-lg">Apply Filters</span>
+      </button>
+    </div>
+
+    <!-- Persistent Mobile Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="px-page-margin py-section-sm flex flex-col gap-6">
+        <a href="/home" class="inline-flex items-baseline gap-0.5 w-fit">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Contemporary architectural silhouettes and noble natural fabrics.</p>
+      </div>
+      <div class="border-t border-light-outline-variant py-4 text-center">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Copyright 2026 © FOREVER. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

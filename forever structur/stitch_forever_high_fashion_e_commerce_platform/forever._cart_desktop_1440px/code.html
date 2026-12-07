@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. — Your Cart (Desktop)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Persistent Desktop Navbar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="/home" class="inline-flex items-baseline gap-0.5 rounded-sm">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="/home" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface"><span data-design-text-token="label-md">Home</span></a>
+          <a href="/collection" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface"><span data-design-text-token="label-md">Collection</span></a>
+          <a href="/about" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface"><span data-design-text-token="label-md">About</span></a>
+          <a href="/contact" class="py-1 font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface"><span data-design-text-token="label-md">Contact</span></a>
+        </nav>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="/login" aria-label="Account" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          </a>
+          <a href="/cart" aria-label="Shopping bag with 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface bg-light-surface-container">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1360px] w-full mx-auto px-page-margin-desktop py-section-sm">
+      <div class="flex items-center gap-3 mb-8">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase tracking-wide">
+          <span class="text-light-on-surface-variant font-normal">Your</span> Cart
+        </h1>
+        <span class="w-10 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+      </div>
+
+      <!-- Cart Items List -->
+      <div class="border-t border-light-outline-variant divide-y divide-light-outline-variant">
+        <!-- Item 1 -->
+        <div class="py-5 grid grid-cols-12 items-center gap-gutter-md">
+          <div class="col-span-6 flex items-center gap-5">
+            <div class="w-20 aspect-[3/4] bg-light-surface-container rounded-sm overflow-hidden shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmqHRKckF1j5sz1xC2tOJA5x1peMFoMRyZRqg5i2XSXCtFbAAlsqKl70vxuVWEKG3WutEnQhmSHe8V2YWVXIn1vf0yveQq4NomYSxPGqJRnAMIZjViuDOfDJIlN9RZoXI4iJzLFbSOaFs4BB9QRf48C4qVLfN7Y6DQddxmU6I5xuIzzJgjvXQ0teoWxC_sc8y96fqUL8A-0gQJZwNFaOQOimVPinDSa5mle5JcAtGZy9sznKNdJmi6te2suFCNwA" alt="Bias-Cut Silk Midi Dress" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-2">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bias-Cut Silk Midi Dress</h2>
+              <div class="flex items-center gap-4">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">$185.00</span>
+                <span class="px-2.5 py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">M</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-4 flex justify-center">
+            <div class="inline-flex items-center border border-light-outline-variant rounded-sm bg-light-surface">
+              <button type="button" aria-label="Decrease quantity" class="w-9 h-9 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+              </button>
+              <span data-design-text-token="body-md" class="w-10 text-center font-body text-body-md tabular-nums">1</span>
+              <button type="button" aria-label="Increase quantity" class="w-9 h-9 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-span-2 flex justify-end">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Bias-Cut Silk Midi Dress" class="w-10 h-10 inline-flex items-center justify-center rounded-full text-light-on-surface hover:text-error hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="py-5 grid grid-cols-12 items-center gap-gutter-md">
+          <div class="col-span-6 flex items-center gap-5">
+            <div class="w-20 aspect-[3/4] bg-light-surface-container rounded-sm overflow-hidden shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0VQt0qoD8xQ2nuysbdSsGXELOsf78SKwiAiLLxH1rME3MgH2of8svSfDRp64ldMYmNKYBA1dp4oA5cKXr3PQfy0PjkrCs9U2faCBku3SAI-O_zqbEqroOzPvzpV7FoNYUef3TmSUZOc4qiuHFYoYvgBolADURp6v40DT0cbKw_b0SMFkrzI7zZz22FrLRG_uufKSQJ0GUb_hClGTaph4Io0Dv1esYKB7ZGMfbadR75WKgyhYYbUBaiQ" alt="Dusty Mauve Ribbed Turtleneck" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-2">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dusty Mauve Ribbed Turtleneck</h2>
+              <div class="flex items-center gap-4">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">$148.00</span>
+                <span class="px-2.5 py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">S</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-4 flex justify-center">
+            <div class="inline-flex items-center border border-light-outline-variant rounded-sm bg-light-surface">
+              <button type="button" aria-label="Decrease quantity" class="w-9 h-9 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+              </button>
+              <span data-design-text-token="body-md" class="w-10 text-center font-body text-body-md tabular-nums">1</span>
+              <button type="button" aria-label="Increase quantity" class="w-9 h-9 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-span-2 flex justify-end">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Dusty Mauve Ribbed Turtleneck" class="w-10 h-10 inline-flex items-center justify-center rounded-full text-light-on-surface hover:text-error hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Totals Card -->
+      <div class="flex justify-end mt-12">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full max-w-md p-6 rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-4">
+          <header class="flex items-center gap-3 border-b border-light-outline-variant pb-3">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-light-on-surface">Cart Totals</h2>
+            <span class="w-8 h-0.5 bg-dusty-mauve inline-block" aria-hidden="true"></span>
+          </header>
+          <div class="flex flex-col gap-3 text-body-md">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-md" class="text-light-on-surface-variant">Subtotal</span>
+              <span data-design-text-token="body-md" class="text-light-on-surface tabular-nums">$333.00</span>
+            </div>
+            <div class="flex items-center justify-between border-t border-light-outline-variant pt-3">
+              <span data-design-text-token="body-md" class="text-light-on-surface-variant">Shipping Fee</span>
+              <span data-design-text-token="body-md" class="text-light-on-surface tabular-nums">$10.00</span>
+            </div>
+            <div class="flex items-center justify-between border-t border-light-outline-variant pt-3 font-semibold">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Total</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">$343.00</span>
+            </div>
+          </div>
+          <footer class="pt-2">
+            <a href="/place-order" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center py-3.5 rounded-sm bg-light-primary hover:bg-dusty-mauve-hover text-light-on-primary font-label text-label-lg uppercase transition-colors">
+              <span data-design-text-token="label-lg">Proceed to Checkout</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </main>
+
+    <footer class="border-t border-light-outline-variant py-5 text-center mt-12">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Copyright 2026 © FOREVER. All Rights Reserved.</p>
+    </footer>
+
+  </div>
+
+
+</body></html>

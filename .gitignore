@@ -1,0 +1,22 @@
+# Environment files (keep .env.example tracked)
+.env
+*.env
+server/.env
+client/.env
+admin/.env
+.env.local
+.env.*.local
+!.env.example
+!*/.env.example
+
+# Dependencies
+node_modules/
+
+# Production builds
+build/
+dist/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store

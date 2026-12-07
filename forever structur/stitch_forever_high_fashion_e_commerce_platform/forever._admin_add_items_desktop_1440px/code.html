@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREVER. Admin — Add Items (Desktop)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="min-h-[1024px] bg-light-surface-container-low text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Admin Top Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin-desktop h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="/home" class="inline-flex items-baseline gap-0.5">
+          <span data-design-text-token="headline-sm" class="font-title text-headline-sm tracking-widest text-light-on-surface uppercase">FOREVER</span>
+          <span class="w-2 h-2 rounded-full bg-dusty-mauve inline-block" aria-hidden="true"></span>
+        </a>
+        <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full border border-dusty-mauve font-label text-label-sm uppercase text-light-on-surface">Admin Panel</span>
+      </div>
+      <a href="/admin/login" class="px-5 py-2 rounded-full bg-light-primary hover:bg-dusty-mauve-hover text-light-on-primary font-label text-label-md uppercase whitespace-nowrap">Logout</a>
+    </header>
+
+    <div class="flex-1 flex">
+      <!-- Admin Left Sidebar -->
+      <aside class="w-60 shrink-0 bg-light-surface border-r border-light-outline-variant pt-6 pl-6 flex flex-col gap-3 min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <a href="/admin/add" class="flex items-center gap-3 px-4 py-3 border-y border-l border-dusty-mauve bg-dusty-mauve-soft rounded-l-sm text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Add Items</span>
+        </a>
+        <a href="/admin/list" class="flex items-center gap-3 px-4 py-3 border-y border-l border-light-outline-variant rounded-l-sm text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">List Items</span>
+        </a>
+        <a href="/admin/orders" class="flex items-center gap-3 px-4 py-3 border-y border-l border-light-outline-variant rounded-l-sm text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Orders</span>
+        </a>
+      </aside>
+
+      <!-- Main Form -->
+      <main class="flex-1 p-10">
+        <form class="max-w-2xl bg-light-surface border border-light-outline-variant rounded-md p-8 flex flex-col gap-6">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Add New Product</h1>
+
+          <!-- 4 Image Upload Slots -->
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Upload Images</span>
+            <div class="grid grid-cols-4 gap-3">
+              <label class="aspect-[3/4] rounded-sm border border-dashed border-dusty-mauve bg-light-surface-container flex flex-col items-center justify-center gap-1 cursor-pointer overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmqHRKckF1j5sz1xC2tOJA5x1peMFoMRyZRqg5i2XSXCtFbAAlsqKl70vxuVWEKG3WutEnQhmSHe8V2YWVXIn1vf0yveQq4NomYSxPGqJRnAMIZjViuDOfDJIlN9RZoXI4iJzLFbSOaFs4BB9QRf48C4qVLfN7Y6DQddxmU6I5xuIzzJgjvXQ0teoWxC_sc8y96fqUL8A-0gQJZwNFaOQOimVPinDSa5mle5JcAtGZy9sznKNdJmi6te2suFCNwA" alt="Uploaded slot 1" class="w-full h-full object-cover">
+              </label>
+              <label class="aspect-[3/4] rounded-sm border border-dashed border-light-outline-variant bg-light-surface-container flex flex-col items-center justify-center gap-1 cursor-pointer text-light-on-surface-variant hover:border-dusty-mauve">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cloud_upload</span>
+                <span class="text-label-sm">Upload</span>
+              </label>
+              <label class="aspect-[3/4] rounded-sm border border-dashed border-light-outline-variant bg-light-surface-container flex flex-col items-center justify-center gap-1 cursor-pointer text-light-on-surface-variant hover:border-dusty-mauve">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cloud_upload</span>
+                <span class="text-label-sm">Upload</span>
+              </label>
+              <label class="aspect-[3/4] rounded-sm border border-dashed border-light-outline-variant bg-light-surface-container flex flex-col items-center justify-center gap-1 cursor-pointer text-light-on-surface-variant hover:border-dusty-mauve">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cloud_upload</span>
+                <span class="text-label-sm">Upload</span>
+              </label>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Product Name</span>
+            <input type="text" placeholder="Bias-Cut Silk Midi Dress" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Product Description</span>
+            <textarea rows="3" placeholder="Cut on the bias from 19-momme champagne mulberry silk..." class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"></textarea>
+          </label>
+
+          <div class="grid grid-cols-3 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Category</span>
+              <select class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option>Women</option>
+                <option>Men</option>
+                <option>Kids</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Subcategory</span>
+              <select class="px-3 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-sm focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option>Topwear</option>
+                <option>Bottomwear</option>
+                <option>Winterwear</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Price ($)</span>
+              <input type="number" placeholder="185" required class="px-3.5 py-2.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-body-md tabular-nums focus:bg-light-surface focus:border-dusty-mauve focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            </label>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Product Sizes</span>
+            <div class="flex items-center gap-2.5">
+              <button type="button" class="px-4 py-2 rounded-sm border-2 border-dusty-mauve bg-dusty-mauve-soft font-label text-label-md">S</button>
+              <button type="button" class="px-4 py-2 rounded-sm border-2 border-dusty-mauve bg-dusty-mauve-soft font-label text-label-md">M</button>
+              <button type="button" class="px-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container font-label text-label-md">L</button>
+              <button type="button" class="px-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface-container font-label text-label-md">XL</button>
+            </div>
+          </div>
+
+          <label class="inline-flex items-center gap-2.5 cursor-pointer w-fit">
+            <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-dusty-mauve focus:ring-dusty-mauve">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Add to Best Sellers</span>
+          </label>
+
+          <div>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="px-10 py-3 rounded-sm bg-light-primary hover:bg-dusty-mauve-hover text-light-on-primary font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">Add Product</span>
+            </button>
+          </div>
+        </form>
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>
